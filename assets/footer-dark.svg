@@ -1,0 +1,48 @@
+<svg width="1200" height="128" viewBox="0 0 1200 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Turning complex ideas into scalable, efficient real-world applications">
+  <defs>
+    <linearGradient id="fBgDark" x1="0" y1="0" x2="1200" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060B16"/>
+      <stop offset="50%" stop-color="#0C1830"/>
+      <stop offset="100%" stop-color="#17163B"/>
+    </linearGradient>
+    <linearGradient id="fLineDark" x1="380" y1="0" x2="820" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fClipDark">
+      <rect width="1200" height="128" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .motto {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 700;
+    }
+    .mono {
+      font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-weight: 600;
+    }
+    .w1 { animation: fw1 9s ease-in-out infinite; }
+    .w2 { animation: fw2 12s ease-in-out infinite; }
+    @keyframes fw1 {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-24px); }
+    }
+    @keyframes fw2 {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(22px); }
+    }
+  </style>
+
+  <g clip-path="url(#fClipDark)">
+    <rect width="1200" height="128" fill="url(#fBgDark)"/>
+    <path class="w2" d="M-50 30 Q 170 4 390 28 T 830 26 T 1280 28 L 1280 0 L -50 0 Z" fill="#818CF8" fill-opacity="0.16"/>
+    <path class="w1" d="M-40 22 Q 190 46 420 20 T 860 22 T 1260 20 L 1260 0 L -40 0 Z" fill="#38BDF8" fill-opacity="0.16"/>
+    <text x="600" y="68" text-anchor="middle" font-size="18" fill="#F1F5F9" class="motto">"Turning complex ideas into scalable, efficient real-world applications."</text>
+    <rect x="400" y="80" width="400" height="2" rx="1" fill="url(#fLineDark)"/>
+    <text x="600" y="104" text-anchor="middle" font-size="13" fill="#38BDF8" class="mono">Thanks for visiting  •  @SahanVkaru  •  Let's build something remarkable</text>
+    <rect x="0.75" y="0.75" width="1198.5" height="126.5" rx="13.5" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5"/>
+  </g>
+</svg>
